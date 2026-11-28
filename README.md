@@ -58,3 +58,10 @@ silently picking one side.
 
 Addresses may be passed to `lookup` and `lookup_range` either as integers or as
 dotted-quad strings. IPv4 only; IPv6 is out of scope.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
