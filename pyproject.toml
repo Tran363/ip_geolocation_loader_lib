@@ -1,6 +1,6 @@
 [project]
 name = "ip-geolocation-loader-lib"
-version = "0.1.0"
+version = "0.1.1"
 description = "Reads an IP-to-country CSV into memory and looks up addresses by binary search."
 requires-python = ">=3.10"
 dependencies = []
